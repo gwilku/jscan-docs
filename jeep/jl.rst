@@ -717,6 +717,52 @@ drivetrain functions.
 Always verify module compatibility before installation.
 ```
 
+Electric Power Steering Pump (Disable/Enable) – Jeep JL / JT / 4xe
+========================================================
+
+This configuration allows the factory electric power steering pump
+(EHPS) to be removed when converting to an aftermarket hydraulic
+power steering system, such as a PSC Motorsports mechanical
+power steering pump conversion.
+
+This modification is commonly performed on vehicles equipped with
+larger tires, upgraded axles, differential lockers or hydraulic
+cylinder assist steering systems.
+
+Benefits of a mechanical pump conversion include:
+
+- Increased hydraulic flow and pressure.
+- Improved steering performance under heavy off-road loads.
+- Reduced risk of factory electric pump overheating.
+- Support for hydraulic cylinder assist steering systems.
+
+Configuration in JScan
+----------------------
+
+1. Turn the ignition ON.
+2. Connect JScan to the vehicle.
+3. Navigate to **Body → Configuration**.
+4. Locate **ESC (Electric Steering Pump)**.
+5. Change the value from **Set** to **Not Set**.
+6. Press **GO** to write the configuration.
+7. Cycle the ignition and check for diagnostic trouble codes.
+
+This configuration tells the vehicle that the factory electric
+power steering pump is no longer installed.
+
+.. warning::
+
+   Only change this setting when a compatible replacement steering
+   system has been properly installed and tested.
+
+   Not all PSC steering upgrades require disabling the electric
+   pump. This is particularly important for 4xe and eTorque models.
+
+For more information about aftermarket hydraulic steering systems,
+visit `PSC Motorsports <https://www.pscsteering.com/>`_.
+
+.. image:: ../img/jl/jl_esc.jpg
+		:width: 200px
 
 
 .. include:: /general/dasm.rst
