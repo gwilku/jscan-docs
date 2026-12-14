@@ -765,10 +765,11 @@ visit `PSC Motorsports <https://www.pscsteering.com/>`_.
 		:width: 200px
 
 
-.. include:: /general/dasm.rst
+.. include:: ../general/dasm.rst
 
-.. include:: /general/power_inverter_eu_conversion.rst
+.. include:: ../general/power_inverter_eu_conversion.rst
 
+.. include:: ../general/ugdo.rst
 
 .. _Connect: https://jscan-docs.readthedocs.io/en/latest/general/getting_started.html#connecting
 .. _SGW Bypass: http://jscan.net/jl-jt-security-bypass/
