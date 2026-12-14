@@ -1,6 +1,5 @@
-########################################
 HomeLink (Universal Garage Door Opener - UGDO) Activation
-########################################
+==================================================
 
 
 HomeLink (Universal Garage Door Opener - UGDO) is a factory
